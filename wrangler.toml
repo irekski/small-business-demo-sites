@@ -1,0 +1,14 @@
+# Static-assets-only Worker: serves everything in ./public with no Worker script.
+name = "small-business-demo-sites"
+compatibility_date = "2026-04-01"
+
+# Set to false and add a custom-domain route if you want the demos reachable only on your own domain.
+workers_dev = true
+
+# To serve from your own domain, add (top-level, above [assets]):
+# routes = [{ pattern = "demo.example.com", custom_domain = true }]
+
+[assets]
+directory = "./public"
+html_handling = "auto-trailing-slash"   # /quillstone -> /quillstone/ (the site uses relative paths)
+not_found_handling = "404-page"         # serves public/404.html

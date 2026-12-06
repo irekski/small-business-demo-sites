@@ -1,0 +1,32 @@
+/* Demo index, Navy & Gold palette. No inline styles or scripts, so the CSP stays 'self'. */
+@font-face{font-family:Inter;src:url(/fonts/inter-latin-fr-var.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Sora;src:url(/fonts/sora-latin-fr-var.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{--navy:#12284A;--gold:#F5B700;--gold-text:#8A6400;--ink:#0D0F1F;--bg:#F6F7FC;--slate:#5B6078;--line:#DCE0EE;--on-dark:#F6F7FC;--on-dark-muted:#C3CADB}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);min-height:100vh;display:flex;flex-direction:column}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px;width:100%}
+a{color:var(--navy);text-decoration-color:var(--gold-text);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--navy);outline-offset:3px;border-radius:6px}
+.top{border-bottom:1px solid var(--line);background:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.logo img{display:block;height:32px;width:auto}
+.back{font-weight:600;font-size:.95rem;text-decoration:none}.back:hover{text-decoration:underline}
+main.wrap{flex:1;padding-top:56px;padding-bottom:72px}
+h1{font-family:Sora,Inter,sans-serif;font-weight:600;color:var(--navy);font-size:clamp(2rem,4.4vw,2.8rem);letter-spacing:-.02em;margin:0 0 .3em}
+.lead{color:var(--slate);font-size:1.12rem;margin:0 0 32px;max-width:620px}
+.cards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--navy);transform:translateY(-3px)}
+.card img{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+.body{display:flex;flex-direction:column;gap:6px;padding:18px 20px 20px}
+.tag{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-text)}
+.h{font-family:Sora,Inter,sans-serif;font-weight:600;color:var(--navy);font-size:1.2rem}
+.p{color:var(--slate);font-size:.95rem}
+.more{margin-top:6px;font-weight:650;color:var(--navy)}
+.foot{background:var(--navy);color:var(--on-dark-muted);border-top:4px solid var(--gold);padding:28px 0}
+.foot img{display:block;height:30px;width:auto;margin-bottom:10px}
+.foot p{margin:0;font-size:.95rem}
+.foot a{color:var(--on-dark);text-decoration-color:var(--gold)}.foot a:hover{color:var(--gold)}
+.foot :focus-visible{outline-color:var(--gold)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}

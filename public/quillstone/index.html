@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- ================= SEO + link previews (edit these when cloning; see README) ================= -->
+  <title>Quillstone Home Services | Home Repairs &amp; Renovations in Wrenfield (sample site)</title>
+  <meta name="description" content="A sample site for a fictional Wrenfield home-services company: roofing, electrical, plumbing, kitchens, decks and painting, with free written quotes.">
+  <meta name="theme-color" content="#1f4e5f">
+  <link rel="canonical" href="https://example.com/quillstone/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Quillstone Home Services (sample site)">
+  <meta property="og:title" content="Quillstone Home Services: home repairs and renovations across Wrenfield">
+  <meta property="og:description" content="A sample small-business website: fast, mobile-first, with click-to-call, a quote form and a project gallery. Quillstone is a fictional business.">
+  <meta property="og:url" content="https://example.com/quillstone/">
+  <meta property="og:image" content="https://example.com/quillstone/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quillstone Home Services sample website hero">
+  <meta property="og:locale" content="en_CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quillstone Home Services: home repairs and renovations across Wrenfield">
+  <meta name="twitter:description" content="A sample small-business website: fast, mobile-first, with click-to-call, a quote form and a project gallery. Quillstone is a fictional business.">
+  <meta name="twitter:image" content="https://example.com/quillstone/img/og-image.jpg">
+  <!-- Demo site: keep out of search engines. Remove for a real client launch. -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4e5f'/%3E%3Cpath d='M14 34 32 18l18 16v14H14z' fill='none' stroke='%23e8a33d' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="img/hero-roofing-1600.webp" imagesrcset="img/hero-roofing-800.webp 800w, img/hero-roofing-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- DEMO BANNER. Text + links come from config.js -> studio -->
+  <aside class="studio-banner" aria-label="About this sample site">
+    <div class="container banner-inner">
+      <a class="wh-logo" id="wh-logo" href="#"><img src="img/brand/logo-light.svg" alt="Sample Studio" width="154" height="30"></a>
+      <p class="banner-text"><span class="demo-pill" data-bind="studio.bannerLabel">Demo</span> <span data-bind="studio.bannerText">Sample site. Quillstone is a fictional business.</span></p>
+      <a class="wh-btn" id="wh-cta" href="#" data-bind="studio.bannerCta">Want a site like this?</a>
+    </div>
+  </aside>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" data-bind="brand"><span class="brand-mark"></span><span>Quillstone<small>Home services &amp; renovations</small></span></a>
+      <nav class="nav" aria-label="Main">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+          <span class="sr-only">Menu</span><span class="bars" aria-hidden="true"></span>
+        </button>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why">Why us</a></li>
+          <li><a href="#work">Our work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-ghost header-call" data-bind="tel">
+        <span data-icon="phone"></span><span data-bind="phone"></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO (text below is a no-JS/first-paint fallback; app.js replaces it from config.js) -->
+    <section class="hero" aria-labelledby="hero-h">
+      <img class="hero-bg" id="hero-img" alt="" width="1600" height="1067" fetchpriority="high" decoding="async"
+           src="img/hero-roofing-1600.webp" srcset="img/hero-roofing-800.webp 800w, img/hero-roofing-1600.webp 1600w" sizes="100vw">
+      <div class="container hero-inner">
+        <p class="eyebrow" data-bind="hero.eyebrow">Serving Wrenfield</p>
+        <h1 id="hero-h" data-bind="hero.heading">Home repairs and renovations across Wrenfield.</h1>
+        <div class="hero-ctas hero-ctas-main">
+          <a class="btn btn-accent btn-lg cta-quote" href="#contact" data-bind="hero.primaryCta">Get a free quote</a>
+          <a class="btn btn-light btn-lg cta-call" href="tel:+15550100142" data-bind="tel"><span data-icon="phone"></span><span data-bind="hero.callCta">Call now</span></a>
+        </div>
+        <p class="hero-sub" data-bind="hero.sub">Roofing, electrical, plumbing, kitchens, decks and painting, with free written quotes.</p>
+        <ul class="hero-highlights" data-list="hero.highlights"><li><svg class="icon"></svg>Free written quotes</li><li><svg class="icon"></svg>Tap to call</li><li><svg class="icon"></svg>Clear service area</li><li><svg class="icon"></svg>Hours posted</li></ul>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services" aria-labelledby="services-h">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">What we do</p>
+          <h2 id="services-h">Services for every corner of your home</h2>
+        </div>
+        <div class="services-grid" data-list="services"></div>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="section alt" id="why" aria-labelledby="why-h">
+      <div class="container why-wrap">
+        <div>
+          <p class="kicker">Why it's easy</p>
+          <h2 id="why-h">Simple from first call to final walkthrough</h2>
+          <div class="reasons" data-list="reasons"></div>
+        </div>
+        <div class="steps-card">
+          <h3>How it works</h3>
+          <ol class="steps" data-list="steps"></ol>
+          <a class="btn btn-primary" href="#contact">Start with a free quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="work" aria-labelledby="work-h">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Recent projects</p>
+          <h2 id="work-h">Our work around Wrenfield</h2>
+          <p class="section-sub">Tap any photo to enlarge.</p>
+        </div>
+        <ul class="gallery" data-list="gallery"></ul>
+      </div>
+    </section>
+
+    <!-- REVIEWS PLACEHOLDER (clearly a sample: no names, stars or quotes) -->
+    <section class="section alt reviews-ph-section" aria-labelledby="reviews-ph-h">
+      <div class="container">
+        <div class="reviews-ph">
+          <h2 id="reviews-ph-h" data-bind="reviewsPlaceholder.title">Sample: your customer reviews appear here</h2>
+          <p data-bind="reviewsPlaceholder.text">On your site, this space shows real reviews from your own customers, added with their permission.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE FORM + CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contact-h">
+      <div class="container contact-wrap">
+        <div class="form-card">
+          <h2 id="contact-h" data-bind="form.heading"></h2>
+          <p class="section-sub" data-bind="form.sub"></p>
+          <form id="quote-form" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="f-name">Name <span aria-hidden="true">*</span></label>
+                <input id="f-name" name="name" autocomplete="name" required aria-describedby="f-name-err">
+                <p class="err" id="f-name-err"></p>
+              </div>
+              <div class="field">
+                <label for="f-contact">Phone or email <span aria-hidden="true">*</span></label>
+                <input id="f-contact" name="contact" autocomplete="tel" inputmode="email" required aria-describedby="f-contact-err" placeholder="555-010-0123 or you@example.com">
+                <p class="err" id="f-contact-err"></p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-service" data-bind="form.serviceLabel"></label>
+              <select id="f-service" name="service" required aria-describedby="f-service-err"></select>
+              <p class="err" id="f-service-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-msg">Message <span aria-hidden="true">*</span></label>
+              <textarea id="f-msg" name="message" rows="4" required aria-describedby="f-msg-err" placeholder="e.g. Leak above the back bedroom after the last rain, roof is about 15 years old."></textarea>
+              <p class="err" id="f-msg-err"></p>
+            </div>
+            <button class="btn btn-accent btn-lg btn-block" type="submit">Send my quote request</button>
+            <p class="form-note">Demo form: nothing is sent or stored.</p>
+          </form>
+          <div class="form-success" id="form-success" tabindex="-1" hidden>
+            <div class="success-icon" data-icon="check"></div>
+            <h3 id="success-title"></h3>
+            <p data-bind="form.successText"></p>
+            <button class="btn btn-ghost" type="button" id="form-reset">Send another request</button>
+          </div>
+        </div>
+
+        <aside class="info-card" aria-label="Contact details">
+          <h3>Talk to a real person</h3>
+          <p><a class="big-tel" data-bind="tel"><span data-icon="phone"></span><span data-bind="phone"></span></a></p>
+          <p><a data-bind="mailto"><span data-icon="mail"></span><span data-bind="business.email"></span></a></p>
+          <h3 class="hours-h">Hours <span class="open-badge" id="open-badge"></span></h3>
+          <table class="hours"><caption class="sr-only">Business hours</caption><tbody data-list="hours"></tbody></table>
+          <p class="hours-note" data-bind="hoursNote"></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SERVICE AREA -->
+    <section class="section alt" id="area" aria-labelledby="area-h">
+      <div class="container area-wrap">
+        <div>
+          <p class="kicker">Service area</p>
+          <h2 id="area-h">Proudly serving all of Wrenfield</h2>
+          <p class="section-sub">From Northmere to Harbourside and everywhere in between. Not sure if we cover you? Just ask.</p>
+          <ul class="chips" data-list="serviceArea"></ul>
+          <h3 class="faq-h">Common questions</h3>
+          <div class="faq" data-list="faq"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="cta-band" aria-label="Get started">
+      <div class="container cta-inner">
+        <h2>Ready to get it fixed?</h2>
+        <div class="hero-ctas">
+          <a class="btn btn-accent btn-lg" href="#contact" data-bind="hero.primaryCta"></a>
+          <a class="btn btn-light btn-lg" data-bind="tel"><span data-icon="phone"></span>Call now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand brand-light" href="#top" data-bind="brand"></a>
+        <p data-bind="business.tagline"></p>
+      </div>
+      <div>
+        <p><a data-bind="tel"><span data-bind="phone"></span></a><br><a data-bind="mailto"><span data-bind="business.email"></span></a></p>
+        <p data-bind="business.city"></p>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <p>© <span id="year"></span> <span data-bind="business.name"></span>. Photos via Pexels.</p>
+      <p class="demo-line">Demo site — fictional business.</p>
+      <p class="studio-credit"><a id="studio-link" class="studio-link" href="#"><img class="wh-mark" src="img/brand/icon.svg" alt="" width="24" height="24"><span data-bind="studio.footerCredit">Demo website</span></a></p>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile action bar -->
+  <div class="mobile-bar" role="region" aria-label="Quick actions">
+    <a class="btn btn-light" data-bind="tel"><span data-icon="phone"></span>Call now</a>
+    <a class="btn btn-accent" href="#contact">Free quote</a>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lb-btn lb-close" type="button" aria-label="Close photo viewer">×</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous photo">‹</button>
+    <figure class="lb-figure">
+      <img id="lb-img" alt="">
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <button class="lb-btn lb-next" type="button" aria-label="Next photo">›</button>
+  </div>
+
+  <noscript><p class="noscript">Please call <a href="tel:+15550100142">555-010-0142</a> for a free quote.</p></noscript>
+</body>
+</html>
